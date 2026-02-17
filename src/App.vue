@@ -4,6 +4,7 @@ import FlipCounter from './components/FlipCounter.vue'
 import { diffWibCalendar } from './lib/diffWibCalendar'
 import { useServerNow } from './lib/useServerNow'
 import { wibPartsFromMs } from './lib/wib'
+import { SpeedInsights } from '@vercel/speed-insights/vue'
 
 const START_MS_UTC = Date.parse('2025-02-25T00:00:00+07:00')
 
@@ -23,6 +24,7 @@ const nowLabel = computed(() => {
 </script>
 
 <template>
+  <SpeedInsights />
   <main class="page">
     <section class="container">
       <header class="header">
