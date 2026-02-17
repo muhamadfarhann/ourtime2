@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { SpeedInsights } from '@vercel/speed-insights/vue'
 import FlipCounter from './components/FlipCounter.vue'
 import { diffWibCalendar } from './lib/diffWibCalendar'
 import { useServerNow } from './lib/useServerNow'
@@ -23,6 +24,7 @@ const nowLabel = computed(() => {
 </script>
 
 <template>
+  <SpeedInsights />
   <main class="page">
     <section class="container">
       <header class="header">
