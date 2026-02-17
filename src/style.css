@@ -1,0 +1,62 @@
+:root {
+  --bg: #458b73;
+  --surface: #458b73;
+  --border: rgba(255, 255, 255, 0.22);
+  --text: #ffffff;
+  --muted: #ffffff;
+  --accent: #ffffff;
+  --ok: #047857;
+  --danger: #b91c1c;
+
+  --radius-lg: 26px;
+  --radius-md: 22px;
+  --radius-sm: 18px;
+
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background-color: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+.flip-clock .flip-clock-card,
+.flip-clock .flip-clock-divider {
+  color: #ffffff;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+@media (min-width: 1025px) {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 560px) {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  #app {
+    height: 100%;
+  }
+}
