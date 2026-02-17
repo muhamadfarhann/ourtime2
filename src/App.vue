@@ -69,6 +69,7 @@ const nowLabel = computed(() => {
   min-height: 100vh;
   display: grid;
   place-items: center;
+  box-sizing: border-box;
   padding: clamp(24px, 6vh, 64px) 16px;
 }
 
@@ -174,6 +175,7 @@ const nowLabel = computed(() => {
     height: 100svh;
     overflow: hidden;
     padding: 16px 12px;
+    touch-action: pan-y;
   }
 
   .container {
